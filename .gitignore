@@ -1,0 +1,60 @@
+# Ignorar binarios y archivos de compilación
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Ignorar archivos de usuario de Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Ignorar archivos de NuGet
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Ignorar archivos de ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Ignorar archivos de build
+[Bb]uild[Ll]og.*
+*.log
+
+# Ignorar archivos temporales de Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Ignorar archivos de configuración local
+*.config.user
+appsettings.Development.json
+*.secrets.json
+
+# Ignorar archivos de prueba
+TestResults/
+*.trx
+*.coverage
+
+# Ignorar archivos de vault de prueba
+*.zdat
+ZelonVault/
+
+# Ignorar archivos de desarrollo
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignorar archivos de documentación generados
+docs/generated/
